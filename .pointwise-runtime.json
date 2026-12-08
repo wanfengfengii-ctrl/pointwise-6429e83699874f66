@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": ["python3", "-B", "-m", "compileall", "-q", "vibclip", "tests"],
+  "verify": ["python3", "-B", "-m", "unittest", "discover", "-s", "tests"],
+  "demo": ["python3", "-B", "-m", "vibclip", "demo"]
+}
